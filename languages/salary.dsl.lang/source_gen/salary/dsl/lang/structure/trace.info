@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123140:jetbrains.mps.baseLanguage.structure.ConstructorDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068390468200:jetbrains.mps.baseLanguage.structure.FieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123159:jetbrains.mps.baseLanguage.structure.IfStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1163670490218:jetbrains.mps.baseLanguage.structure.SwitchStatement" />
+  <root>
+    <file name="ConceptPresentationAspectImpl.java">
+      <unit at="11,0,70,0" name="salary.dsl.lang.structure.ConceptPresentationAspectImpl" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <unit at="10,0,38,0" name="salary.dsl.lang.structure.LanguageConceptSwitch" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <unit at="18,0,131,0" name="salary.dsl.lang.structure.StructureAspectDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:ac42a426-04d7-41a5-a880-7cd6243e264c(salary.dsl.lang.structure)/5338329093806575143">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="5338329093806575143" at="16,0,17,0" concept="2" trace="props_SalaryModel" />
+      <node id="5338329093806575143" at="53,40,54,76" concept="5" />
+      <node id="5338329093806575143" at="54,76,55,45" concept="1" />
+      <node id="5338329093806575143" at="55,45,56,43" concept="1" />
+      <node id="5338329093806575143" at="57,9,58,33" concept="6" />
+      <node id="5338329093806575143" at="52,45,57,9" concept="3" />
+      <scope id="5338329093806575143" at="53,40,56,43">
+        <var name="cpb" id="5338329093806575143" />
+      </scope>
+      <scope id="5338329093806575143" at="52,45,58,33" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="5338329093806575143" at="16,0,17,0" concept="7" trace="SalaryModel" />
+      <node id="5338329093806575143" at="24,52,25,50" concept="1" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="5338329093806575143" at="23,0,24,0" concept="2" trace="myConceptSalaryModel" />
+      <node id="5338329093806575143" at="56,45,57,36" concept="6" />
+      <node id="5338329093806575143" at="110,69,111,161" concept="5" />
+      <node id="5338329093806575143" at="111,161,112,33" concept="1" />
+      <node id="5338329093806575143" at="112,33,113,102" concept="1" />
+      <node id="5338329093806575143" at="113,102,114,17" concept="1" />
+      <node id="5338329093806575830" at="114,17,115,110" concept="1" />
+      <node id="5338329093806575839" at="115,110,116,204" concept="1" />
+      <node id="5338329093806575840" at="116,204,117,202" concept="1" />
+      <node id="5338329093806575841" at="117,202,118,197" concept="1" />
+      <node id="5338329093806575842" at="118,197,119,200" concept="1" />
+      <node id="5338329093806575143" at="119,200,120,22" concept="6" />
+      <node id="5338329093806575143" at="110,0,122,0" concept="8" trace="createDescriptorForSalaryModel#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="5338329093806575143" at="56,45,57,36" />
+      <scope id="5338329093806575143" at="110,69,120,22">
+        <var name="b" id="5338329093806575143" />
+      </scope>
+      <scope id="5338329093806575143" at="110,0,122,0" />
+    </file>
+  </root>
+  <root nodeRef="r:ac42a426-04d7-41a5-a880-7cd6243e264c(salary.dsl.lang.structure)/5338329093806575831">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="5338329093806575831" at="15,0,16,0" concept="2" trace="props_ResultFormula" />
+      <node id="5338329093806575831" at="46,42,47,76" concept="5" />
+      <node id="5338329093806575831" at="47,76,48,47" concept="1" />
+      <node id="5338329093806575831" at="48,47,49,45" concept="1" />
+      <node id="5338329093806575831" at="50,9,51,35" concept="6" />
+      <node id="5338329093806575831" at="45,47,50,9" concept="3" />
+      <scope id="5338329093806575831" at="46,42,49,45">
+        <var name="cpb" id="5338329093806575831" />
+      </scope>
+      <scope id="5338329093806575831" at="45,47,51,35" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="5338329093806575831" at="15,0,16,0" concept="7" trace="ResultFormula" />
+      <node id="5338329093806575831" at="23,48,24,52" concept="1" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="5338329093806575831" at="22,0,23,0" concept="2" trace="myConceptResultFormula" />
+      <node id="5338329093806575831" at="54,47,55,38" concept="6" />
+      <node id="5338329093806575831" at="102,71,103,163" concept="5" />
+      <node id="5338329093806575831" at="103,163,104,34" concept="1" />
+      <node id="5338329093806575831" at="104,34,105,102" concept="1" />
+      <node id="5338329093806575831" at="105,102,106,17" concept="1" />
+      <node id="479990252618620358" at="106,17,107,114" concept="1" />
+      <node id="5338329093806575831" at="107,114,108,22" concept="6" />
+      <node id="5338329093806575831" at="102,0,110,0" concept="8" trace="createDescriptorForResultFormula#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="5338329093806575831" at="54,47,55,38" />
+      <scope id="5338329093806575831" at="102,71,108,22">
+        <var name="b" id="5338329093806575831" />
+      </scope>
+      <scope id="5338329093806575831" at="102,0,110,0" />
+    </file>
+  </root>
+  <root nodeRef="r:ac42a426-04d7-41a5-a880-7cd6243e264c(salary.dsl.lang.structure)/5338329093806575833">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="5338329093806575833" at="17,0,18,0" concept="2" trace="props_Tax" />
+      <node id="5338329093806575833" at="60,32,61,76" concept="5" />
+      <node id="5338329093806575833" at="61,76,62,37" concept="1" />
+      <node id="5338329093806575833" at="62,37,63,35" concept="1" />
+      <node id="5338329093806575833" at="64,9,65,25" concept="6" />
+      <node id="5338329093806575833" at="59,37,64,9" concept="3" />
+      <scope id="5338329093806575833" at="60,32,63,35">
+        <var name="cpb" id="5338329093806575833" />
+      </scope>
+      <scope id="5338329093806575833" at="59,37,65,25" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="5338329093806575833" at="17,0,18,0" concept="7" trace="Tax" />
+      <node id="5338329093806575833" at="25,50,26,42" concept="1" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="5338329093806575833" at="24,0,25,0" concept="2" trace="myConceptTax" />
+      <node id="5338329093806575833" at="58,37,59,28" concept="6" />
+      <node id="5338329093806575833" at="122,61,123,153" concept="5" />
+      <node id="5338329093806575833" at="123,153,124,34" concept="1" />
+      <node id="5338329093806575833" at="124,34,125,102" concept="1" />
+      <node id="5338329093806575833" at="125,102,126,17" concept="1" />
+      <node id="479990252618609748" at="126,17,127,111" concept="1" />
+      <node id="5338329093806575833" at="127,111,128,22" concept="6" />
+      <node id="5338329093806575833" at="122,0,130,0" concept="8" trace="createDescriptorForTax#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="5338329093806575833" at="58,37,59,28" />
+      <scope id="5338329093806575833" at="122,61,128,22">
+        <var name="b" id="5338329093806575833" />
+      </scope>
+      <scope id="5338329093806575833" at="122,0,130,0" />
+    </file>
+  </root>
+  <root nodeRef="r:ac42a426-04d7-41a5-a880-7cd6243e264c(salary.dsl.lang.structure)/5338329093806575834">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="5338329093806575834" at="12,0,13,0" concept="2" trace="props_BaseSalary" />
+      <node id="5338329093806575834" at="25,39,26,76" concept="5" />
+      <node id="5338329093806575834" at="26,76,27,44" concept="1" />
+      <node id="5338329093806575834" at="27,44,28,42" concept="1" />
+      <node id="5338329093806575834" at="29,9,30,32" concept="6" />
+      <node id="5338329093806575834" at="24,44,29,9" concept="3" />
+      <scope id="5338329093806575834" at="25,39,28,42">
+        <var name="cpb" id="5338329093806575834" />
+      </scope>
+      <scope id="5338329093806575834" at="24,44,30,32" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="5338329093806575834" at="12,0,13,0" concept="7" trace="BaseSalary" />
+      <node id="5338329093806575834" at="20,116,21,49" concept="1" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="5338329093806575834" at="19,0,20,0" concept="2" trace="myConceptBaseSalary" />
+      <node id="5338329093806575834" at="48,44,49,35" concept="6" />
+      <node id="5338329093806575834" at="74,68,75,160" concept="5" />
+      <node id="5338329093806575834" at="75,160,76,34" concept="1" />
+      <node id="5338329093806575834" at="76,34,77,102" concept="1" />
+      <node id="5338329093806575834" at="77,102,78,17" concept="1" />
+      <node id="5338329093806575844" at="78,17,79,113" concept="1" />
+      <node id="5338329093806575834" at="79,113,80,22" concept="6" />
+      <node id="5338329093806575834" at="74,0,82,0" concept="8" trace="createDescriptorForBaseSalary#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="5338329093806575834" at="48,44,49,35" />
+      <scope id="5338329093806575834" at="74,68,80,22">
+        <var name="b" id="5338329093806575834" />
+      </scope>
+      <scope id="5338329093806575834" at="74,0,82,0" />
+    </file>
+  </root>
+  <root nodeRef="r:ac42a426-04d7-41a5-a880-7cd6243e264c(salary.dsl.lang.structure)/5338329093806575835">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="5338329093806575835" at="14,0,15,0" concept="2" trace="props_Condition" />
+      <node id="5338329093806575835" at="39,38,40,76" concept="5" />
+      <node id="5338329093806575835" at="40,76,41,43" concept="1" />
+      <node id="5338329093806575835" at="41,43,42,41" concept="1" />
+      <node id="5338329093806575835" at="43,9,44,31" concept="6" />
+      <node id="5338329093806575835" at="38,43,43,9" concept="3" />
+      <scope id="5338329093806575835" at="39,38,42,41">
+        <var name="cpb" id="5338329093806575835" />
+      </scope>
+      <scope id="5338329093806575835" at="38,43,44,31" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="5338329093806575835" at="14,0,15,0" concept="7" trace="Condition" />
+      <node id="5338329093806575835" at="22,48,23,48" concept="1" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="5338329093806575835" at="21,0,22,0" concept="2" trace="myConceptCondition" />
+      <node id="5338329093806575835" at="52,43,53,34" concept="6" />
+      <node id="5338329093806575835" at="92,67,93,159" concept="5" />
+      <node id="5338329093806575835" at="93,159,94,34" concept="1" />
+      <node id="5338329093806575835" at="94,34,95,102" concept="1" />
+      <node id="5338329093806575835" at="95,102,96,17" concept="1" />
+      <node id="5338329093806575881" at="96,17,97,115" concept="1" />
+      <node id="479990252618555247" at="97,115,98,177" concept="1" />
+      <node id="5338329093806575884" at="98,177,99,111" concept="1" />
+      <node id="5338329093806575835" at="99,111,100,22" concept="6" />
+      <node id="5338329093806575835" at="92,0,102,0" concept="8" trace="createDescriptorForCondition#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="5338329093806575835" at="52,43,53,34" />
+      <scope id="5338329093806575835" at="92,67,100,22">
+        <var name="b" id="5338329093806575835" />
+      </scope>
+      <scope id="5338329093806575835" at="92,0,102,0" />
+    </file>
+  </root>
+  <root nodeRef="r:ac42a426-04d7-41a5-a880-7cd6243e264c(salary.dsl.lang.structure)/5338329093806575837">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="5338329093806575837" at="13,0,14,0" concept="2" trace="props_BonusRule" />
+      <node id="5338329093806575837" at="32,38,33,76" concept="5" />
+      <node id="5338329093806575837" at="33,76,34,43" concept="1" />
+      <node id="5338329093806575837" at="34,43,35,41" concept="1" />
+      <node id="5338329093806575837" at="36,9,37,31" concept="6" />
+      <node id="5338329093806575837" at="31,43,36,9" concept="3" />
+      <scope id="5338329093806575837" at="32,38,35,41">
+        <var name="cpb" id="5338329093806575837" />
+      </scope>
+      <scope id="5338329093806575837" at="31,43,37,31" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="5338329093806575837" at="13,0,14,0" concept="7" trace="BonusRule" />
+      <node id="5338329093806575837" at="21,49,22,48" concept="1" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="5338329093806575837" at="20,0,21,0" concept="2" trace="myConceptBonusRule" />
+      <node id="5338329093806575837" at="50,43,51,34" concept="6" />
+      <node id="5338329093806575837" at="82,67,83,159" concept="5" />
+      <node id="5338329093806575837" at="83,159,84,34" concept="1" />
+      <node id="5338329093806575837" at="84,34,85,102" concept="1" />
+      <node id="5338329093806575837" at="85,102,86,17" concept="1" />
+      <node id="5338329093806575845" at="86,17,87,110" concept="1" />
+      <node id="5338329093806575846" at="87,110,88,203" concept="1" />
+      <node id="5338329093806575858" at="88,203,89,192" concept="1" />
+      <node id="5338329093806575837" at="89,192,90,22" concept="6" />
+      <node id="5338329093806575837" at="82,0,92,0" concept="8" trace="createDescriptorForBonusRule#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="5338329093806575837" at="50,43,51,34" />
+      <scope id="5338329093806575837" at="82,67,90,22">
+        <var name="b" id="5338329093806575837" />
+      </scope>
+      <scope id="5338329093806575837" at="82,0,92,0" />
+    </file>
+  </root>
+  <root nodeRef="r:ac42a426-04d7-41a5-a880-7cd6243e264c(salary.dsl.lang.structure)/5338329093806575929">
+    <file name="EnumerationDescriptor_ComparisonOperator.java">
+      <node id="5338329093806575929" at="14,53,15,184" concept="9" />
+      <node id="5338329093806575930" at="18,0,19,0" concept="2" trace="myMember_GT_0" />
+      <node id="5338329093806575934" at="19,0,20,0" concept="2" trace="myMember_LT_0" />
+      <node id="5338329093806575935" at="20,0,21,0" concept="2" trace="myMember_GE_0" />
+      <node id="5338329093806575936" at="21,0,22,0" concept="2" trace="myMember_LE_0" />
+      <node id="5338329093806575937" at="22,0,23,0" concept="2" trace="myMember_EQ_0" />
+      <node id="5338329093806575929" at="24,0,25,0" concept="2" trace="myIndex" />
+      <node id="5338329093806575929" at="25,0,26,0" concept="2" trace="myMembers" />
+      <node id="5338329093806575929" at="29,62,30,16" concept="6" />
+      <node id="5338329093806575929" at="35,68,36,21" concept="6" />
+      <node id="5338329093806575929" at="42,29,43,18" concept="6" />
+      <node id="5338329093806575930" at="46,16,47,29" concept="6" />
+      <node id="5338329093806575934" at="48,16,49,29" concept="6" />
+      <node id="5338329093806575935" at="50,16,51,29" concept="6" />
+      <node id="5338329093806575936" at="52,16,53,29" concept="6" />
+      <node id="5338329093806575937" at="54,16,55,29" concept="6" />
+      <node id="5338329093806575929" at="56,5,57,16" concept="6" />
+      <node id="5338329093806575929" at="62,73,63,39" concept="5" />
+      <node id="5338329093806575929" at="64,22,65,18" concept="6" />
+      <node id="5338329093806575929" at="66,5,67,32" concept="6" />
+      <node id="5338329093806575929" at="14,0,17,0" concept="0" trace="EnumerationDescriptor_ComparisonOperator#()V" />
+      <node id="5338329093806575929" at="41,88,44,5" concept="3" />
+      <node id="5338329093806575929" at="63,39,66,5" concept="3" />
+      <node id="5338329093806575929" at="27,0,32,0" concept="4" trace="getDefault#()Ljetbrains/mps/smodel/runtime/EnumerationDescriptor/MemberDescriptor;" />
+      <node id="5338329093806575929" at="33,0,38,0" concept="4" trace="getMembers#()Ljava/util/List;" />
+      <node id="5338329093806575929" at="60,0,69,0" concept="4" trace="getMember#(J)Ljetbrains/mps/smodel/runtime/EnumerationDescriptor/MemberDescriptor;" />
+      <node id="5338329093806575929" at="44,5,56,5" concept="10" />
+      <node id="5338329093806575929" at="39,0,59,0" concept="4" trace="getMember#(Ljava/lang/String;)Ljetbrains/mps/smodel/runtime/EnumerationDescriptor/MemberDescriptor;" />
+      <scope id="5338329093806575929" at="14,53,15,184" />
+      <scope id="5338329093806575929" at="29,62,30,16" />
+      <scope id="5338329093806575929" at="35,68,36,21" />
+      <scope id="5338329093806575929" at="42,29,43,18" />
+      <scope id="5338329093806575930" at="46,16,47,29" />
+      <scope id="5338329093806575934" at="48,16,49,29" />
+      <scope id="5338329093806575935" at="50,16,51,29" />
+      <scope id="5338329093806575936" at="52,16,53,29" />
+      <scope id="5338329093806575937" at="54,16,55,29" />
+      <scope id="5338329093806575929" at="64,22,65,18" />
+      <scope id="5338329093806575929" at="14,0,17,0" />
+      <scope id="5338329093806575929" at="27,0,32,0" />
+      <scope id="5338329093806575929" at="33,0,38,0" />
+      <scope id="5338329093806575929" at="62,73,67,32">
+        <var name="index" id="5338329093806575929" />
+      </scope>
+      <scope id="5338329093806575929" at="60,0,69,0">
+        <var name="idValue" id="5338329093806575929" />
+      </scope>
+      <scope id="5338329093806575929" at="41,88,57,16" />
+      <scope id="5338329093806575929" at="39,0,59,0">
+        <var name="memberName" id="5338329093806575929" />
+      </scope>
+      <unit id="5338329093806575929" at="12,0,70,0" name="salary.dsl.lang.structure.EnumerationDescriptor_ComparisonOperator" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="5338329093806575929" at="25,0,26,0" concept="2" trace="myEnumerationComparisonOperator" />
+    </file>
+  </root>
+</debug-info>
+

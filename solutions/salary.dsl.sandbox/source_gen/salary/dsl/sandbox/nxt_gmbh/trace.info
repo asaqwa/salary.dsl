@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <root nodeRef="r:68c35e8e-63d5-4731-9ded-d12d1c471e59(salary.dsl.sandbox.nxt_gmbh)/6800599756160660295">
+    <file name="map_SalaryModel.java">
+      <unit id="6800599756160660295" at="6,0,8,0" name="salary.dsl.sandbox.nxt_gmbh.map_SalaryModel" />
+    </file>
+  </root>
+</debug-info>
+

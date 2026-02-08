@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MPSProject">
+    <projectModules>
+      <modulePath path="$PROJECT_DIR$/languages/salary.dsl.lang/salary.dsl.lang.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/salary.dsl.sandbox/salary.dsl.sandbox.msd" folder="" />
+    </projectModules>
+  </component>
+</project>
